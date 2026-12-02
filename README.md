@@ -14,11 +14,20 @@ The application guides the sequence. Between tables, confirm where the machine o
 
 | Platform | Package |
 |---|---|
-| Windows x64 | [Setup.exe](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.103.0/Laser-Studio-0.103.0-x64-Setup.exe) |
-| Linux x86-64 | [AppImage](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.103.0/Laser-Studio-0.103.0-x86_64.AppImage) |
-| Debian / Ubuntu x64 | [DEB](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.103.0/Laser-Studio-0.103.0-amd64.deb) |
+| Windows x64 | [Setup.exe](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.104.0/Laser-Studio-0.104.0-x64-Setup.exe) |
+| Linux x86-64 | [AppImage](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.104.0/Laser-Studio-0.104.0-x86_64.AppImage) |
+| Debian / Ubuntu x64 | [DEB](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.104.0/Laser-Studio-0.104.0-amd64.deb) |
 
 [All releases and checksums](https://github.com/AlphaStudioDE/LaserStudio/releases). This repository hosts downloads and product information. The development repository is private.
+
+## New in 0.104.0
+
+- Split engraving start: USB streaming with native automatic-sleep protection, or experimental Wi-Fi transfer of the whole prepared table to a Hanboost TF card. Upload and start are separate confirmations.
+- T1 FAQ, original manufacturer tutorials and all ten T1 Pro manufacturer presets. Four material categories require an additional acknowledgement; speed units must be selected explicitly.
+- Custom presets without a fixed profile-count cap.
+- Linux local background processing uses Python 3 when configured.
+
+Whole-file TF mode has been exercised with simulators and still requires physical validation on your device. Keep the monitoring connection during initial tests.
 
 ## From one table to a production layout
 
@@ -53,6 +62,10 @@ Laser Studio has a standalone Electron desktop application and a full FreedomSli
 Device profiles include Hanboost T1 and T1 Pro 55 x 55 mm. Snapmaker Artisan Premium 40W has an experimental 400 x 400 mm/SACP implementation. Artisan hardware compatibility is not yet confirmed; it still needs qualification on an actual machine. Its 40W workflow uses manual start on the machine screen.
 
 Verify the origin, focus, controller configuration and material settings on your own equipment. Startup does not automatically connect or begin a job.
+
+### FreedomSlicer 0.104.0 packages
+
+Install [desktop services 0.104.0](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-native-v0.104.0) from the official Store, restart FreedomSlicer, then install the [workspace 0.104.0](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-module-v0.104.0). The native Store package currently targets Windows x64. Publication on GitHub is not Store approval. The workspace release also contains copy-ready Store submission fields.
 
 ## Support development
 
