@@ -14,20 +14,23 @@ The application guides the sequence. Between tables, confirm where the machine o
 
 | Platform | Package |
 |---|---|
-| Windows x64 | [Setup.exe](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.104.0/Laser-Studio-0.104.0-x64-Setup.exe) |
-| Linux x86-64 | [AppImage](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.104.0/Laser-Studio-0.104.0-x86_64.AppImage) |
-| Debian / Ubuntu x64 | [DEB](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.104.0/Laser-Studio-0.104.0-amd64.deb) |
+| Windows x64 | [Setup.exe](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.105.0/Laser-Studio-0.105.0-x64-Setup.exe) |
+| Linux x86-64 | [AppImage](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.105.0/Laser-Studio-0.105.0-x86_64.AppImage) |
+| Debian / Ubuntu x64 | [DEB](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.105.0/Laser-Studio-0.105.0-amd64.deb) |
 
 [All releases and checksums](https://github.com/AlphaStudioDE/LaserStudio/releases). This repository hosts downloads and product information. The development repository is private.
 
-## New in 0.104.0
+## Laser Studio 0.105.0
 
-- Split engraving start: USB streaming with native automatic-sleep protection, or experimental Wi-Fi transfer of the whole prepared table to a Hanboost TF card. Upload and start are separate confirmations.
-- T1 FAQ, original manufacturer tutorials and all ten T1 Pro manufacturer presets. Four material categories require an additional acknowledgement; speed units must be selected explicitly.
-- Custom presets without a fixed profile-count cap.
-- Linux local background processing uses Python 3 when configured.
+- Switch between Simple, Normal and Advanced. Reveal extra settings locally without changing the project.
+- Import PNG, JPEG, SVG, PDF and DXF through one file picker.
+- Use the compact toolbar, bottom sheet tabs and responsive side panels. Desktop layouts were checked from 800 to 1920 pixels wide.
+- Review the selected table, toolpaths, estimated time, speed, power and passes before starting.
+- Hanboost preparation now handles the fixed origin after successful homing. If homing is needed, the app asks before moving the axes.
+- Select streaming or experimental Wi-Fi TF upload from the split button. Choosing upload writes the file to the card. Starting it requires separate confirmation.
+- Improved contrast, clearer dialogs and consistent toolbar icons.
 
-Whole-file TF mode has been exercised with simulators and still requires physical validation on your device. Keep the monitoring connection during initial tests.
+**Hardware validation:** This release was tested with software fixtures. Physical positioning and engraving remain unverified. Supervise the machine and keep the monitoring connection during testing.
 
 ## From one table to a production layout
 
@@ -63,9 +66,9 @@ Device profiles include Hanboost T1 and T1 Pro 55 x 55 mm. Snapmaker Artisan Pre
 
 Verify the origin, focus, controller configuration and material settings on your own equipment. Startup does not automatically connect or begin a job.
 
-### FreedomSlicer 0.104.0 packages
+### FreedomSlicer 0.105.0 packages
 
-Install [desktop services 0.104.0](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-native-v0.104.0) from the official Store, restart FreedomSlicer, then install the [workspace 0.104.0](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-module-v0.104.0). The native Store package currently targets Windows x64. Publication on GitHub is not Store approval. The workspace release also contains copy-ready Store submission fields.
+Install [desktop services 0.105.0](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-native-v0.105.0) from the official Store, restart FreedomSlicer, then install the [workspace 0.105.0](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-module-v0.105.0). The native Store package currently targets Windows x64. Publication on GitHub is not Store approval. The workspace release also contains copy-ready Store submission fields.
 
 ## Support development
 
