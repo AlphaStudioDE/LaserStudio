@@ -1,10 +1,6 @@
-<p align="center"><img src="branding/laser-studio-icon.png" width="112" alt="Laser Studio icon"></p>
-<h1 align="center">Laser Studio</h1>
+<p align="center"><a href="#download"><img src="branding/laser-studio-0.105.0.png" width="560" alt="Laser Studio 0.105.0 for Windows, Linux and experimental macOS. Promotional illustration of a lion engraved on wood."></a></p>
 <p align="center"><strong>Design a single piece. Prepare a whole series.</strong></p>
-<p align="center">Laser engraving design, image preparation and guided multi-table work in one desktop workspace.</p>
-<p align="center"><a href="https://github.com/AlphaStudioDE/LaserStudio/releases/latest"><strong>Windows and Linux downloads</strong></a></p>
-
-![Laser Studio multi-table design workspace](screenshots/multi-table-design.png)
+<p align="center"><a href="#download">Download for Windows, Linux or macOS</a></p>
 
 Laser Studio started with a practical idea: a small engraving area should still let you prepare a larger project. Begin with one table, add the next one in the direction you need, and give each table its own lettering, artwork or personalized item.
 
@@ -37,6 +33,8 @@ The application guides the sequence. Between tables, confirm where the machine o
 **Hardware validation:** This release was tested with software fixtures. Physical positioning and engraving remain unverified. Supervise the machine and keep the monitoring connection during testing.
 
 ## From one table to a production layout
+
+![Laser Studio multi-table design workspace](screenshots/multi-table-design.png)
 
 - Start with one table and add more to the left, right, above or below.
 - Copy a table for batch work or use different designs across the layout.
