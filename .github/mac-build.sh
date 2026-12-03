@@ -4,7 +4,17 @@ base="$PWD"
 mkdir work && cd work
 curl -fsSL --retry 3 https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.105.0/Laser-Studio-0.105.0-amd64.deb -o app.deb
 echo 'd9bc9eca4c06d3bce1b157816dd0c094ea70c6f2d324213551b575657b4fcde6  app.deb' | shasum -a 256 -c -
-ar -x app.deb
+python3 - <<'PY'
+from pathlib import Path
+with open('app.deb','rb') as f:
+    assert f.readline()==b'!<arch>\n'
+    while header:=f.read(60):
+        size=int(header[48:58])
+        if header[:16].strip().rstrip(b'/')==b'data.tar.xz':
+            Path('data.tar.xz').write_bytes(f.read(size))
+            break
+        f.seek(size+size%2,1)
+PY
 tar xf data.tar.*
 npm install --no-audit --no-fund @electron/asar@4.3.2 electron-builder@26.15.3 electron@45.4.1 @playwright/test@1.65.1
 node_modules/.bin/asar extract 'opt/Laser Studio/resources/app.asar' app
