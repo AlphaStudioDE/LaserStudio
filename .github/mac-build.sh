@@ -45,7 +45,7 @@ mv "$bundle" ../image/
 cd ..
 app='image/Laser Studio.app'
 exe="$app/Contents/MacOS/Laser Studio"
-lipo -verify_arch "$(uname -m)" "$exe"
+lipo "$exe" -verify_arch "$(uname -m)"
 cat > entitlements.plist <<'EOF'
 <plist version="1.0"><dict><key>com.apple.security.cs.allow-jit</key><true/></dict></plist>
 EOF
@@ -61,3 +61,4 @@ trap 'hdiutil detach "$PWD/mounted"' EXIT
 cp "$base/.github/mac-test.mjs" .
 node mac-test.mjs
 shasum -a 256 "$file"
+
