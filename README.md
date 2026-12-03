@@ -6,6 +6,8 @@ Laser Studio started with a practical idea: a small engraving area should still 
 
 The application guides the sequence. Between tables, confirm where the machine or workpiece has been repositioned before continuing. You can cancel the remaining work at any step. Each area holds separate motifs; manually repositioned borders are not intended for seamless image stitching.
 
+[Explore the three workspace modes and screenshot gallery](#see-laser-studio-in-action)
+
 ## Download
 
 [macOS experimental release and installation notes](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/mac-preview-v0.105.0) · Apple Silicon and Intel. These standalone builds are ad-hoc signed and have no Apple notarization. macOS may block them. Offline editor checks passed on both architectures. Physical device support remains unverified.
@@ -32,33 +34,61 @@ The application guides the sequence. Between tables, confirm where the machine o
 
 **Hardware validation:** This release was tested with software fixtures. Physical positioning and engraving remain unverified. Supervise the machine and keep the monitoring connection during testing.
 
-## From one table to a production layout
+## See Laser Studio in action
 
-![Laser Studio multi-table design workspace](screenshots/multi-table-design.png)
+These screenshots show the 0.105.0 editor with sample projects. Click any image for a closer look. Switch modes at any time. Your artwork and settings stay in the project.
 
-- Start with one table and add more to the left, right, above or below.
-- Copy a table for batch work or use different designs across the layout.
-- Prepare personalized text and CSV-driven series.
-- Review the order in the table simulation before working with the machine.
-- Keep separate project sheets, save `.lsr` files and recover interrupted preparation.
+### ❤️ Simple · Start with one design
 
-![Table arrangement and work sequence](screenshots/table-arrangement.png)
+Import an image, add text or draw a shape. Pick a material on the right. Open **More settings** when you need a finer adjustment.
 
-## An editor built around the engraving
+![Simple mode with a fox portrait on a single 55 mm table and the material picker](screenshots/grayscale-design.png)
 
-Live text previews, custom TTF/OTF fonts, multi-selection, grouping, rotation and alignment sit alongside smart guides for edges, centers and 45-degree directions. Add artwork, arrange whole motifs and preview the paths without leaving the workspace.
+### 🟡 Normal · Make a whole set
 
-![Path preparation and simulation](screenshots/path-preview.png)
+Here, six tags share a frame and each has its own lettering. Copy a layout to another table, change the text and keep everything in one project. Smart guides help align edges, centers and diagonals.
 
-## Give images the preparation they need
+![Normal mode showing six individually lettered tags in a two-row layout](screenshots/multi-table-design.png)
 
-Crop and tune raster artwork, work with grayscale power modulation or dithering, and review the result before applying changes. Local VTracer smooth-curve tracing is optional and has a preview before you commit. Vector imports, shape tools and text remain editable.
+### 🟧 Advanced · Inspect the paths
 
-Optional Cloudflare Workers AI generation uses your own account. Local image editing and tracing do not require a cloud account.
+Use layers to organize operations. Set power, speed and passes, then generate the paths to inspect the geometry and travel moves before sending a job.
 
-![Local grayscale preparation](screenshots/grayscale-image-tools.png)
+![Advanced mode with layers, operation settings and generated paths](screenshots/path-preview.png)
 
-The artwork above is a software preview. It is not a photograph or a guarantee of the result on a material.
+## How a small table handles a larger project
+
+Add tables in any direction. Each table holds a separate motif. Leave space between designs so a small positioning difference won't interrupt a continuous line.
+
+| Arrange the tables | Rehearse the sequence |
+|---|---|
+| [![Table layout](screenshots/table-arrangement.png)](screenshots/table-arrangement.png) | [![Offline table simulation](screenshots/table-simulation.png)](screenshots/table-simulation.png) |
+| Copy a design or change the arrangement. | Walk through the order offline. During a real series, confirm each repositioning or cancel the remaining tables. |
+
+## Prepare a photo or turn it into curves
+
+Compare the source with the processed image. Adjust the crop, brightness and contrast, then choose grayscale power modulation, a threshold or dithering. The preview helps you judge the artwork. The finished engraving also depends on the material and machine.
+
+![Fox portrait shown side by side in the image editor](screenshots/grayscale-image-tools.png)
+
+Optional **VTracer** converts raster artwork into smooth vector curves locally. Review the result before applying it. You can also trace images generated with your own Cloudflare Workers AI account.
+
+![VTracer preview with the detected curves highlighted in cyan](screenshots/smooth-curves.png)
+
+## Review before starting
+
+Choose streaming or experimental Wi-Fi transfer from the split button. The review shows the current table, estimated time, paths, maximum power, speed and passes. In TF mode the file is already on the card when you confirm whether to start.
+
+![Final job review for a sample lettering project using a simulated controller](screenshots/job-review.png)
+
+*Captured with a simulated controller. No physical engraving was performed.*
+
+## Working on a smaller screen?
+
+The toolbar switches to compact controls, side panels collapse and sheet tabs stay below the canvas. Double-click a sheet to rename it or open its menu to duplicate it.
+
+![Compact workspace with the three mode icons and bottom sheet tabs](screenshots/compact.png)
+
 
 ## Standalone and FreedomSlicer
 
