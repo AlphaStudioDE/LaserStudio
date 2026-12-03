@@ -1,1 +1,2 @@
 modules/** -text
+*.sh text eol=lf
