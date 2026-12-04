@@ -10,19 +10,21 @@ The application guides the sequence. Between tables, confirm where the machine o
 
 ## Download
 
-[macOS experimental release and installation notes](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/mac-preview-v0.105.0) · Apple Silicon and Intel. These standalone builds are ad-hoc signed and have no Apple notarization. macOS may block them. Offline editor checks passed on both architectures. Physical device support remains unverified.
+[macOS experimental release and installation notes](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/mac-preview-v0.105.1) · Apple Silicon and Intel. These standalone builds are ad-hoc signed and have no Apple notarization. macOS may block them. Offline editor checks passed on both architectures. Physical device support remains unverified.
 
 | Platform | Package |
 |---|---|
-| Windows x64 | [Setup.exe](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.105.0/Laser-Studio-0.105.0-x64-Setup.exe) |
-| Linux x86-64 | [AppImage](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.105.0/Laser-Studio-0.105.0-x86_64.AppImage) |
-| Debian / Ubuntu x64 | [DEB](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.105.0/Laser-Studio-0.105.0-amd64.deb) |
-| macOS Apple Silicon (experimental) | [DMG](https://github.com/AlphaStudioDE/LaserStudio/releases/download/mac-preview-v0.105.0/Laser-Studio-0.105.0-mac-arm64.dmg) |
-| macOS Intel (experimental) | [DMG](https://github.com/AlphaStudioDE/LaserStudio/releases/download/mac-preview-v0.105.0/Laser-Studio-0.105.0-mac-x64.dmg) |
+| Windows x64 | [Setup.exe](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.105.1/Laser-Studio-0.105.1-x64-Setup.exe) |
+| Linux x86-64 | [AppImage](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.105.1/Laser-Studio-0.105.1-x86_64.AppImage) |
+| Debian / Ubuntu x64 | [DEB](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.105.1/Laser-Studio-0.105.1-amd64.deb) |
+| macOS Apple Silicon (experimental) | [DMG](https://github.com/AlphaStudioDE/LaserStudio/releases/download/mac-preview-v0.105.1/Laser-Studio-0.105.1-mac-arm64.dmg) |
+| macOS Intel (experimental) | [DMG](https://github.com/AlphaStudioDE/LaserStudio/releases/download/mac-preview-v0.105.1/Laser-Studio-0.105.1-mac-x64.dmg) |
 
 [All releases and checksums](https://github.com/AlphaStudioDE/LaserStudio/releases). This repository hosts downloads and product information. The development repository is private.
 
-## Laser Studio 0.105.0
+## Laser Studio 0.105.1
+
+This update improves English, German and Polish messages, including the USB port picker, cancellation and device errors.
 
 - Switch between Simple, Normal and Advanced. Reveal extra settings locally without changing the project.
 - Import PNG, JPEG, SVG, PDF and DXF through one file picker.
@@ -98,9 +100,9 @@ Device profiles include Hanboost T1 and T1 Pro 55 x 55 mm. Snapmaker Artisan Pre
 
 Verify the origin, focus, controller configuration and material settings on your own equipment. Startup does not automatically connect or begin a job.
 
-### FreedomSlicer 0.105.0 packages
+### FreedomSlicer 0.105.1 packages
 
-Install [desktop services 0.105.0](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-native-v0.105.0) from the official Store, restart FreedomSlicer, then install the [workspace 0.105.0](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-module-v0.105.0). Native packages cover Windows x64, Linux x64 and experimental macOS builds for Apple Silicon and Intel. Windows and Linux passed isolated installation and editor service tests. Both Mac variants still need runtime testing. Use a FreedomSlicer build with platform selection. Publication on GitHub is not Store approval. The workspace release also contains copy-ready Store submission fields.
+Once approved in the Store, install [desktop services 0.105.1](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-native-v0.105.1) from the official Store, restart FreedomSlicer, then install the [workspace 0.105.1](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-module-v0.105.1). Native packages cover Windows x64, Linux x64 and experimental macOS builds for Apple Silicon and Intel. The Windows companion passed isolated installation tests. Linux and Mac integration still needs confirmation for this version. Use a FreedomSlicer build with platform selection. Publication on GitHub is not Store approval. The workspace release also contains copy-ready Store submission fields.
 
 ## Support development
 
