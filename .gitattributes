@@ -1,2 +1,4 @@
 modules/** -text
 *.sh text eol=lf
+
+multiplatform/** -text

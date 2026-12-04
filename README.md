@@ -100,7 +100,7 @@ Verify the origin, focus, controller configuration and material settings on your
 
 ### FreedomSlicer 0.105.0 packages
 
-Install [desktop services 0.105.0](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-native-v0.105.0) from the official Store, restart FreedomSlicer, then install the [workspace 0.105.0](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-module-v0.105.0). The native Store package currently targets Windows x64. Publication on GitHub is not Store approval. The workspace release also contains copy-ready Store submission fields.
+Install [desktop services 0.105.0](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-native-v0.105.0) from the official Store, restart FreedomSlicer, then install the [workspace 0.105.0](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-module-v0.105.0). Native packages cover Windows x64, Linux x64 and experimental macOS builds for Apple Silicon and Intel. Windows and Linux passed isolated installation and editor service tests. Both Mac variants still need runtime testing. Use a FreedomSlicer build with platform selection. Publication on GitHub is not Store approval. The workspace release also contains copy-ready Store submission fields.
 
 ## Support development
 
