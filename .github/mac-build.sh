@@ -2,8 +2,8 @@ set -euo pipefail
 test "$(node -p process.arch)" = "$ARCH"
 base="$PWD"
 mkdir work && cd work
-curl -fsSL --retry 3 https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.105.1/Laser-Studio-0.105.1-amd64.deb -o app.deb
-echo 'd693cec454b0e6cae2338433ab04c4f4a58b90b876ec44b0fcfd27f4d15de8f8  app.deb' | shasum -a 256 -c -
+curl -fsSL --retry 3 https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.106.0/Laser-Studio-0.106.0-amd64.deb -o app.deb
+echo 'f7beba6d6b040b4a528bd4259e8c375274f854eab1d2c149cd61c062e8be7c96  app.deb' | shasum -a 256 -c -
 python3 - <<'PY'
 from pathlib import Path
 with open('app.deb','rb') as f:
@@ -52,7 +52,7 @@ EOF
 codesign --force --deep --sign - --entitlements entitlements.plist "$app"
 codesign --verify --deep --strict "$app"
 ln -s /Applications image/Applications
-file="$base/Laser-Studio-0.105.1-mac-$ARCH.dmg"
+file="$base/Laser-Studio-0.106.0-mac-$ARCH.dmg"
 hdiutil create -volname 'Laser Studio' -srcfolder image -format UDZO "$file"
 hdiutil verify "$file"
 mkdir mounted

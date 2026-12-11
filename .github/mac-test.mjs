@@ -7,7 +7,7 @@ try{
  const page=await app.firstWindow();
  const errors=[];
  page.on('pageerror',e=>errors.push(e.message));
- assert.equal(await app.evaluate(({app})=>app.getVersion()),'0.105.1');
+ assert.equal(await app.evaluate(({app})=>app.getVersion()),'0.106.0');
  assert.equal(await app.evaluate(()=>process.arch),process.env.ARCH);
  await page.waitForSelector('[data-organized=true]');
  for(const mode of ['simple','normal','advanced']){
