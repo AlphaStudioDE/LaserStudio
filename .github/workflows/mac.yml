@@ -29,7 +29,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          test "$(gh release view mac-preview-v0.106.0 --json isDraft -q .isDraft)" = true
-          gh release upload mac-preview-v0.106.0 "Laser-Studio-0.106.0-mac-$ARCH.dmg"
+          test "$(gh release view mac-preview-v0.106.1 --json isDraft -q .isDraft)" = true
+          gh release upload mac-preview-v0.106.1 "Laser-Studio-0.106.1-mac-$ARCH.dmg"
 
 
