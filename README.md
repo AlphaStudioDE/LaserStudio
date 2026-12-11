@@ -10,15 +10,15 @@ The application guides the sequence. Between tables, confirm where the machine o
 
 ## Download
 
-[macOS experimental release and installation notes](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/mac-preview-v0.105.1) · Apple Silicon and Intel. These standalone builds are ad-hoc signed and have no Apple notarization. macOS may block them. Offline editor checks passed on both architectures. Physical device support remains unverified.
+[macOS experimental release and installation notes](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/mac-preview-v0.106.1) · Apple Silicon and Intel. These standalone builds are ad-hoc signed and have no Apple notarization. macOS may block them. Offline editor checks passed on both architectures. Physical device support remains unverified.
 
 | Platform | Package |
 |---|---|
 | Windows x64 | [Setup.exe](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.106.1/Laser-Studio-0.106.1-x64-Setup.exe) |
 | Linux x86-64 | [AppImage](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.106.1/Laser-Studio-0.106.1-x86_64.AppImage) |
 | Debian / Ubuntu x64 | [DEB](https://github.com/AlphaStudioDE/LaserStudio/releases/download/v0.106.1/Laser-Studio-0.106.1-amd64.deb) |
-| macOS Apple Silicon (experimental) | [DMG](https://github.com/AlphaStudioDE/LaserStudio/releases/download/mac-preview-v0.105.1/Laser-Studio-0.105.1-mac-arm64.dmg) |
-| macOS Intel (experimental) | [DMG](https://github.com/AlphaStudioDE/LaserStudio/releases/download/mac-preview-v0.105.1/Laser-Studio-0.105.1-mac-x64.dmg) |
+| macOS Apple Silicon (experimental) | [DMG](https://github.com/AlphaStudioDE/LaserStudio/releases/download/mac-preview-v0.106.1/Laser-Studio-0.106.1-mac-arm64.dmg) |
+| macOS Intel (experimental) | [DMG](https://github.com/AlphaStudioDE/LaserStudio/releases/download/mac-preview-v0.106.1/Laser-Studio-0.106.1-mac-x64.dmg) |
 
 [All releases and checksums](https://github.com/AlphaStudioDE/LaserStudio/releases). This repository hosts downloads and product information. The development repository is private.
 
