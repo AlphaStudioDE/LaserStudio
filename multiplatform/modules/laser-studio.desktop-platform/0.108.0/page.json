@@ -1,0 +1,20 @@
+{
+  "format": "freedom.module-page@1",
+  "id": "laser-studio.desktop-platform",
+  "version": "0.108.0",
+  "readme": {
+    "path": "README.md",
+    "bytes": 2646,
+    "sha256": "7ff16113a802c7ed69051a7cebd95b1f3043c63172ccd37e16816acb7f27a2a9"
+  },
+  "images": [
+    {
+      "path": "logo.png",
+      "bytes": 186977,
+      "sha256": "5f62436a6eea9b38c246f0f77df996b734fb99126efca0c0198964947d0654f2",
+      "mime": "image/png",
+      "alt": "Laser Studio",
+      "role": "logo"
+    }
+  ]
+}

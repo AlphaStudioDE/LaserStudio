@@ -7,13 +7,15 @@ try{
  const page=await app.firstWindow();
  const errors=[];
  page.on('pageerror',e=>errors.push(e.message));
- assert.equal(await app.evaluate(({app})=>app.getVersion()),'0.107.0');
+ assert.equal(await app.evaluate(({app})=>app.getVersion()),'0.108.0');
  assert.equal(await app.evaluate(()=>process.arch),process.env.ARCH);
  await page.waitForSelector('[data-organized=true]');
  for(const mode of ['simple','normal','advanced']){
  const b=page.locator('.studio-levels [data-level='+mode+']');
  await b.click();await expect(b).toHaveAttribute('aria-pressed','true');
  }
+ await expect(page.locator('#quickEngrave button').first()).toHaveCSS('background-color','rgb(165, 15, 29)');
+ await expect(page.locator('#laser-root')).toHaveCSS('color','rgb(255, 255, 255)');
  await page.locator('[data-pane=design]').hover();
  await page.locator('#addRect').click();
  await expect(page.locator('#canvas [data-id]').first()).toBeAttached();

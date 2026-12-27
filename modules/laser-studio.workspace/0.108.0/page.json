@@ -1,0 +1,60 @@
+{
+  "format": "freedom.module-page@1",
+  "id": "laser-studio.workspace",
+  "version": "0.108.0",
+  "readme": {
+    "path": "README.md",
+    "bytes": 3522,
+    "sha256": "aa24cb4d5bec8d5f9eeaabdc4cd5354522c5a1d8e8f328f5fe3207d50c361c71"
+  },
+  "images": [
+    {
+      "path": "logo.png",
+      "bytes": 186977,
+      "sha256": "5f62436a6eea9b38c246f0f77df996b734fb99126efca0c0198964947d0654f2",
+      "mime": "image/png",
+      "alt": "Laser Studio",
+      "role": "logo"
+    },
+    {
+      "path": "multi-table-design.png",
+      "bytes": 160131,
+      "sha256": "1efc48f9222d9edbcb14eb56551a31485f9fac592a9c7419d62de1208f00ed47",
+      "mime": "image/png",
+      "alt": "multi table design",
+      "role": "screenshot"
+    },
+    {
+      "path": "table-arrangement.png",
+      "bytes": 140522,
+      "sha256": "e2fe91ace583de560fb86fb8c7348e9c49820d285dfd2758e19884ae75d4c3e4",
+      "mime": "image/png",
+      "alt": "table arrangement",
+      "role": "screenshot"
+    },
+    {
+      "path": "path-preview.png",
+      "bytes": 195390,
+      "sha256": "e950deb29966fbf5a066d7f610215dbc3bf25316d7be1308cb986b423f2fa813",
+      "mime": "image/png",
+      "alt": "path preview",
+      "role": "screenshot"
+    },
+    {
+      "path": "table-simulation.png",
+      "bytes": 87480,
+      "sha256": "9fcaa13b72ca044101f37076a3ee7431d8a9612a360f3a636c77154ff36326d6",
+      "mime": "image/png",
+      "alt": "table simulation",
+      "role": "screenshot"
+    },
+    {
+      "path": "grayscale-image-tools.png",
+      "bytes": 247471,
+      "sha256": "3c7873331cd85d51424be4d822b45dab3f312fcb1f63bd7753c7ad417218a04b",
+      "mime": "image/png",
+      "alt": "grayscale image tools",
+      "role": "screenshot"
+    }
+  ]
+}
